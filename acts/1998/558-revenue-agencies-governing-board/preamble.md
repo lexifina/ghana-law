@@ -1,0 +1,1 @@
+AN ACT to establish the governing body of the revenue agencies as a central governing body in place of the existing governing boards of the respective national revenue agencies, to provide for the membership and functions of the board and to provide for related matters.
