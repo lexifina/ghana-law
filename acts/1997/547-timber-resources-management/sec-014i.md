@@ -1,0 +1,2 @@
+# 14I. Personal Remittances.
+There shall be provided to expatriate personnel employed or engaged in an investment in forestry or wildlife, banking facilities through authorised dealer banks for making remittances abroad except that the remittances shall not exceed the total official wage of the expatriate personnel.[As inserted by the Timber Resources Management (Amendment) Act, 2002 (Act 617), s.3]
