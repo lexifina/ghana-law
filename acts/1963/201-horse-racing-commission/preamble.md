@@ -1,0 +1,1 @@
+AN ACT to provide for the establishment of a Commission to exercise a general surveillance over horse-racing, including the investigation of reports alleging corrupt practices in or in connection with the conduct of horse-racing and to provide for related matters.
