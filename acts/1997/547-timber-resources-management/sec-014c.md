@@ -1,0 +1,2 @@
+# 14C. Incentives for special investment.
+For the purpose of promoting strategic or major investments in the forestry and wildlife sector, the Minister may, on the recommendation of the Commission and in consultation with such other state agencies as the Minister may determine, negotiate specific incentives in addition to the incentives provided in section 14A for such period as may be specified in the relevant timber utilization contract.[As inserted by the Timber Resources Management (Amendment) Act, 2002 (Act 617), s.3]
