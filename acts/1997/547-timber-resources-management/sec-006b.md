@@ -1,0 +1,2 @@
+# 6B. Disqualification for Involvement in Illegal Timber Operations.
+Where a holder of timber rights who seeks to be granted further timber rights has been convicted of or admits to 2 illegal transactions or operation in the industry, in the 2 years immediately preceding the application, the application shall not be granted.[As inserted by the Timber Resources Management (Amendment) Act, 2002 (Act 617), s.2]
