@@ -1,0 +1,1 @@
+AN ACT to repeal the Mining Operations (Government Participation) Decree, 1972 (N.R.C.D. 132) as amended and to make provision for the continued operation of Ashanti Goldfields Corporation (Ghana) Ltd., and Ghana Consolidated Diamond Ltd., under the Companies Act, 1963 (Act 179) and to provide for related matters.
