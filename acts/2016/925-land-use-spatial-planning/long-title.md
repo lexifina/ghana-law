@@ -1,0 +1,2 @@
+# Long title
+AN ACT to revise and consolidate the laws on land use and spatial planning, provide for sustainable development of land and human settlements through a decentralised planning system, ensure judicious use of land in order to improve quality of life, promote health and safety in respect of human settlements and to regulate national, regional, district and local spatial planning, and generally to provide for spatial aspects of socio economic development and for related matters.
