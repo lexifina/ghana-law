@@ -1,0 +1,2 @@
+# Long title
+AN ACT to establish the Office of the Special Prosecutor as a specialised agency to investigate specific cases of alleged or suspected corruption and corruption-related offences involving public officers and politically exposed persons in the performance of their functions as well as persons in the private sector involved in the commission of alleged or suspected corruption and corruption-related offences, prosecute these offences on the authority of the Attorney-General and provide for related matters.
