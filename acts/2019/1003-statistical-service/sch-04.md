@@ -1,0 +1,7 @@
+# Fourth Schedule (Section 58)
+Consequential amendments
+No. | Enactment | How affected
+1. | Civil Service Act, 1993 (PNDCL 327) | Section 12(1)(d) is amended by the substitution for that paragraph of"(d)A Research, Statistics, Public Relations and Information Division that shall collaborate with the Statistical Service in the adoption of statistical standards, concepts, definitions, methods, programmes, particularly those related to data collection activities.".
+2. | National Development Planning Commission Act, 1994 (Act 479) | Section 14 is amended by the insertion of a new subsection (3)"(3)The Commission through the Director-General shall collaborate with the Statistical Service on population issues and the compilation of related official statistics required for development planning.".
+3. | Ghana Revenue Authority Act, 2009 (Act 791) | (a)Section 3(f) is amended by the substitution for that paragraph of"(f)prepare and publish reports and statistics related to its revenue collection in consultation and collaboration with the Statistical Service;".(b)Section 26 is amended by the addition of a new subsection (5)"(5)The Commissioner-General shall send a copy of the annual report including the report of the Auditor-General to the Government Statistician for the compilation of official statistics.".
+4. | Tourism Act, 2011 (Act 817) | Section 3(m) is amended by the substitution for that paragraph of"(m)collaborate with the Statistical Service to collect, compile and publish information and statistics in respect of activities regulated under the Act.".

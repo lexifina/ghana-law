@@ -1,0 +1,12 @@
+# Third Schedule (Section 57)
+Enactments to be read as one with this Act
+No. | Enactment | Provision on statistics
+1. | Precious Minerals Marketing Corporations Act, 1989 (PNDCL 219) | (a)Section 22(1)(d) that requires the Precious Minerals Marketing Corporation to send a production and financial plan to the Government Statistician.(b)Section 22(5) that requires the Managing Director of the Corporation to send a comprehensive operational report with monthly targets to the Government Statistician.(c)Section 26(2)(c) that requires the Managing Director of the Corporation to send a copy of the annual report on the activities and operations of the Corporation to the Government Statistician.
+2. | Fisheries Commission Act 1993 (Act 457) | Section 19(3)(c) that requires the governing body, the Authority, to send a copy of the annual report to the Statistical Service.
+3. | Energy Commission Act 1997 (Act 541) | Section 2(d) that requires the Energy Commission to secure a comprehensive database for national decision making on the extent of development and utilisation of energy resources available to the nation.
+4. | Driver and Vehicle Licensing Authority Act 1999 (Act 569) | Section 3(k) that requires the Driver and Vehicle Licensing Authority to maintain registers containing particulars of licensed motor vehicles, driving instructors, driving schools and drivers of motor vehicles.
+5. | Data Protection Act, 2012 (Act 843) | Section 18 that requires a person who processes personal data to ensure that the personal data is processed(a)without infringing the privacy rights of the data subject;(b)in a lawful manner; and(c)in a reasonable manner.
+Section 26 that requires a data controller who processes personal data to ensure that the data is complete, accurate, up to data and not misleading having regard to the purpose for the collection or processing of the personal data.
+Section 34 that states that the provisions of any legislation relating to the right to information of any data subject shall be additional to data subject rights under the Act.
+Subsection (3) of section 65 that provides that personal data which is processed only for research purposes is exemptfrom the provisions of the Act if(a)the data is processed in compliance with the relevant conditions; and(b)the results of the research or resulting statistics are not made available in the form which identifies the data subject or any of them.
+6. | African Charter on Statistics | Ghana has adopted and ratified the African Charter on Statistics for implementation.
