@@ -8,6 +8,8 @@ acts/<year>/<number>-<short name>/     Acts of Parliament, by year of the Act an
     preamble.md                        long title, date of assent and enacting words
     sec-001.md ... sec-NNN.md          one file per section ("sec-012a.md" for an inserted section 12A)
     schedule-01.md ...                 one file per Schedule
+acts/<year>/<series>-<number>-<short name>/   decrees and laws of the military governments: N.L.C.D., N.R.C.D., S.M.C.D., A.F.R.C.D. and P.N.D.C.L.
+                                       (acts/1982/pndcl-29-...); same files as an Act
 constitution/                          the Constitution of 1992: art-NNN.md per article, preamble.md, schN-... per Schedule
 subsidiary/<year>/<kind>-<number>-<short name>/   Executive Instruments (ei-9-creation-districts); no Legislative or
                                        Constitutional Instruments yet
