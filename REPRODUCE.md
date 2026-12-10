@@ -248,19 +248,19 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the configuration and the Constitution reader, and chose the acts. No model wrote, summarised or transformed legal text: the text is parsed by deterministic code.
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote Lexifina's code and chose the source. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF's text layer.
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
+- An AI model wrote the configuration and the Constitution reader, and chose the acts. No model wrote, summarised or transformed legal text: the text is parsed by deterministic code.
+- An AI model wrote Lexifina's code and chose the source. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF's text layer.
+- An AI model wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
+- An AI model wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
+- An AI model wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
+- An AI model wrote the reader and this driver. No model wrote, summarised or transformed legal text: the reader is deterministic code reading the PDF text layer.
 - GPT-6 wrote deterministic extraction and validation code and inspected the source images. No model wrote, corrected, paraphrased or summarised law text.
 - GPT-6 added image-accounting metadata. The source law text and its dates are unchanged.
 
@@ -284,7 +284,7 @@ Source: the Parliament of Ghana Library repository (https://repository.parliamen
 4. `tools/parliament/relayout.py` made the one pure-rename commit from `act/<year>/<number>/` to
    `acts/<year>/<number>-<short name>/`.
 
-Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote these scripts. No model wrote, summarised or transformed legal
+An AI model wrote these scripts. No model wrote, summarised or transformed legal
 text.
 5. `python -X utf8 tools/parliament/build_rev.py <repo>`: the Library's Revised Editions (consolidations) that have a
    text layer, read and checked as in step 3, each committed as one consolidated version credited to the Library.

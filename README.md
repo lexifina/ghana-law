@@ -94,7 +94,7 @@ Each Act is credited to itself (`Act 651`), and the Renewable Energy Act's secon
 
 See [`LICENSE`](LICENSE). The GhaLII texts are under CC BY-NC 4.0, crediting GhaLII as the source, so they may be used only for non-commercial purposes; the Parliament Library's repository states no licence or terms (under the Copyright Act, 2005 (Act 690), section 3, copyright in works made for the Government vests in the Government). Texts copied from secondary sources (WIPO Lex, FAOLEX, and the government compilations of the Constitution) are marked `Source-status: secondary copy` in their commits, and [`LICENSE`](LICENSE) lists each source's terms. Lexifina's arrangement, commit messages, tables and tools are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by AI models (Claude Opus 5.5 and GPT-6), as [`REPRODUCE.md`](REPRODUCE.md) records.
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by AI models (an AI model and GPT-6), as [`REPRODUCE.md`](REPRODUCE.md) records.
 
 ## Visualisations
 
