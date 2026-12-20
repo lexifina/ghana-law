@@ -1,4 +1,9 @@
 {
+ "corpus": "ghana/national/acts",
+ "name": "Ghana",
+ "language": "en",
+ "publisher": "GhaLII",
+ "in_force_trailer": "In-force",
  "id": "gh/national/acts",
  "global_law_path": "ghana/national/acts",
  "country": "GH",
